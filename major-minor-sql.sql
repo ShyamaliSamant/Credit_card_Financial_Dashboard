@@ -1,0 +1,26 @@
+LOAD DATA LOCAL INFILE 'D:/credit_card.csv'
+INTO TABLE cc_detail
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+desc cc_detail;
+SELECT * from cc_detail;
+
+LOAD DATA LOCAL INFILE 'D:/customer.csv'
+INTO TABLE cust_detail
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+
+
+
+
+
+
+
+
+
+
